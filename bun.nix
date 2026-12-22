@@ -617,13 +617,13 @@
     url = "https://registry.npmjs.org/@sveltejs/adapter-cloudflare/-/adapter-cloudflare-8.0.2.tgz";
     hash = "sha512-coCu5QGjy14Z7ywLWarwk2Is2fN1/LN7+ZCSZ2kC19M4tc63uhnYQjn/fvAx44b5R9q1+x0F83kvbIZDTaSwOA==";
   };
-  "@sveltejs/adapter-node@6.0.7" = fetchurl {
-    url = "https://registry.npmjs.org/@sveltejs/adapter-node/-/adapter-node-6.0.7.tgz";
-    hash = "sha512-T4E5aqsTuo8905fydzwBGODbJeecSYprdXee0/zJiYtOWj8FVBQCa1urn6qnK9vvBQrsMofZD76Q6d6GUmLKAg==";
+  "@sveltejs/adapter-node@6.0.8" = fetchurl {
+    url = "https://registry.npmjs.org/@sveltejs/adapter-node/-/adapter-node-6.0.8.tgz";
+    hash = "sha512-Z4FIa1X1vVRFb20YmhkAcoPVKnDa0JJ8vbRn8izAsqjGjTN7kw8eYR5Fd7Lv1GMVbxLGqu8C/+GGcYDFqxMaMg==";
   };
-  "@sveltejs/adapter-server@0.2.0" = fetchurl {
-    url = "https://registry.npmjs.org/@sveltejs/adapter-server/-/adapter-server-0.2.0.tgz";
-    hash = "sha512-ybwc7XrrTL5adVYQPoK5y/xiR3MNeRq5koAWfW+yPyi5fPzCFJ/kNDWWgp6JBACB8MV2ET6DhB97q7MMlEL+2A==";
+  "@sveltejs/adapter-server@0.2.1" = fetchurl {
+    url = "https://registry.npmjs.org/@sveltejs/adapter-server/-/adapter-server-0.2.1.tgz";
+    hash = "sha512-tbn46NUQ7Dpnr8HrXHwu1+vg/1U7dNqbfqVVwrM1yNaX+wJ/VaIlXUpHSfnwIAuPN3snAOmx3vd3A+5QkM6EPQ==";
   };
   "@sveltejs/enhanced-img@1.0.0" = fetchurl {
     url = "https://registry.npmjs.org/@sveltejs/enhanced-img/-/enhanced-img-1.0.0.tgz";
