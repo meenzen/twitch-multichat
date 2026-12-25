@@ -189,9 +189,17 @@ in {
               proxyPass = "http://unix:${cfg.socketPath}";
               # only the headers the app reads, fixed to `origin`
               recommendedProxySettings = false;
+              # The others are listed so headers set at a higher level
+              # (services.nginx.recommendedProxySettings) are clearly
+              # dropped: an empty value isn't sent, Host keeps nginx's
+              # default.
               extraConfig = ''
                 proxy_set_header X-Forwarded-Proto ${builtins.elemAt originParts 0};
                 proxy_set_header X-Forwarded-Host ${builtins.elemAt originParts 1};
+                proxy_set_header Host $proxy_host;
+                proxy_set_header X-Real-IP "";
+                proxy_set_header X-Forwarded-For "";
+                proxy_set_header X-Forwarded-Server "";
               '';
             };
           };
