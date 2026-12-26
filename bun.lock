@@ -8,7 +8,7 @@
         "@babel/eslint-parser": "^8.0.0",
         "@eslint/js": "^10.0.0",
         "@ethercorps/sveltekit-og": "^4.2.1",
-        "@fontsource/inter": "^5.2.8",
+        "@fontsource/inter": "^6.0.0",
         "@happy-dom/global-registrator": "^21.0.3",
         "@lucide/svelte": "^1.59.0",
         "@sveltejs/adapter-cloudflare": "^8.0.0",
@@ -198,7 +198,7 @@
 
     "@ethercorps/sveltekit-og": ["@ethercorps/sveltekit-og@4.3.0", "", { "dependencies": { "@resvg/resvg-wasm": "^2.6.2", "satori": "^0.25.0", "satori-html": "0.3.2", "std-env": "^4.1.0", "unwasm": "^0.5.3" }, "peerDependencies": { "@sveltejs/kit": ">=2.0.0", "takumi-js": "^2.0.1" }, "optionalPeers": ["takumi-js"] }, "sha512-UjcR/D7XOXTSPpOHfMd9b1a5DrNe00lUCwdkkh0RhMY/VG4cPk0D/9Y+fZ7g0r04lorSajdosvr6YPro88eaaw=="],
 
-    "@fontsource/inter": ["@fontsource/inter@5.3.0", "", {}, "sha512-RofMylZmjlJEfELXeNHFWBRcSs75rGU/6bV2S2jfnvv/3rPXPGe0LgUJTklcHZ9lM4OZmAVFhcJPnACfb91A3g=="],
+    "@fontsource/inter": ["@fontsource/inter@6.0.0", "", {}, "sha512-Czbu4oqh7nsu/uczFIfuTZue8ErqDNBOeIAb88RxiXkmVIEI2SHxWH/aIMO0XXqKx8FNDvLBAoA6pEgJjMILDw=="],
 
     "@happy-dom/global-registrator": ["@happy-dom/global-registrator@21.0.4", "", { "dependencies": { "@types/node": ">=20.0.0", "happy-dom": "^21.0.4" } }, "sha512-Bbr0hW9hhDhBf3Jp0EyDlkCbFgbr0z2jd3BMKYOYW+fOkPM4Nx195GMXyCtRCGEgoNn6i09FabXrSkNFm2ONzg=="],
 
