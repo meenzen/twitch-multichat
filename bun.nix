@@ -313,9 +313,9 @@
     url = "https://registry.npmjs.org/@ethercorps/sveltekit-og/-/sveltekit-og-4.3.0.tgz";
     hash = "sha512-UjcR/D7XOXTSPpOHfMd9b1a5DrNe00lUCwdkkh0RhMY/VG4cPk0D/9Y+fZ7g0r04lorSajdosvr6YPro88eaaw==";
   };
-  "@fontsource/inter@5.3.0" = fetchurl {
-    url = "https://registry.npmjs.org/@fontsource/inter/-/inter-5.3.0.tgz";
-    hash = "sha512-RofMylZmjlJEfELXeNHFWBRcSs75rGU/6bV2S2jfnvv/3rPXPGe0LgUJTklcHZ9lM4OZmAVFhcJPnACfb91A3g==";
+  "@fontsource/inter@6.0.3" = fetchurl {
+    url = "https://registry.npmjs.org/@fontsource/inter/-/inter-6.0.3.tgz";
+    hash = "sha512-bec0XIIn0aTJnXLtQA29WYK8vowkie5Z1lId4mYznNr3YS/2sHQ4nr1/lFxKHnC82+rXoPwTCeA5POVi06knkw==";
   };
   "@happy-dom/global-registrator@21.0.4" = fetchurl {
     url = "https://registry.npmjs.org/@happy-dom/global-registrator/-/global-registrator-21.0.4.tgz";

@@ -17,7 +17,7 @@
     "@babel/eslint-parser": "^8.0.0",
     "@eslint/js": "^10.0.0",
     "@ethercorps/sveltekit-og": "^4.2.1",
-    "@fontsource/inter": "^5.2.8",
+    "@fontsource/inter": "^6.0.0",
     "@happy-dom/global-registrator": "^21.0.3",
     "@lucide/svelte": "^1.59.0",
     "@sveltejs/adapter-cloudflare": "^8.0.0",
