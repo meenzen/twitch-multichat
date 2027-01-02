@@ -39,7 +39,7 @@
     "globals": "^17.5.0",
     "linkifyjs": "^4.3.3",
     "pixelmatch": "^8.0.0",
-    "pngjs": "^7.0.0",
+    "pngjs": "^8.0.0",
     "prettier": "^3.8.3",
     "prettier-plugin-svelte": "^4.0.0",
     "svelte": "^5.55.4",
